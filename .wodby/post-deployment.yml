@@ -8,4 +8,5 @@ jobs:
     env:
       FOO: bar2
     steps:
-    - run: drush status
+    # Drush 15 runs through Drupal's dr command; it has no drush command.
+    - run: dr status

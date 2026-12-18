@@ -16,10 +16,10 @@
     ],
     "require": {
         "composer/installers": "^2.3",
-        "drupal/core-composer-scaffold": "^11.5",
-        "drupal/core-recipe-unpack": "^11.5",
-        "drupal/core-project-message": "^11.5",
-        "drupal/core-recommended": "^11.5"
+        "drupal/core-composer-scaffold": "^12",
+        "drupal/core-recipe-unpack": "^12",
+        "drupal/core-project-message": "^12",
+        "drupal/core-recommended": "^12"
     },
     "conflict": {
         "drupal/drupal": "*"
@@ -101,6 +101,7 @@
         }
     },
     "require-dev": {
-        "drush/drush": "^13.8"
+        "chi-teck/drupal-code-generator": "4.x-dev@dev",
+        "drush/drush": "^15@RC"
     }
 }
